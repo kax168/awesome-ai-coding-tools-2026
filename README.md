@@ -12,6 +12,7 @@
 ## 📋 Contents
 
 - [AI Code Editors](#ai-code-editors)
+- **[OpenMagic](https://github.com/Kalmuraee/OpenMagic)** - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
 - [Code Completion & Copilots](#code-completion--copilots)
 - [Code Review & Quality](#code-review--quality)
 - [Documentation Generators](#documentation-generators)
