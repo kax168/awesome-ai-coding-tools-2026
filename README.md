@@ -29,6 +29,9 @@ The AI-first code editor built on VSCode. Natural language editing, codebase-awa
 ### [Windsurf](https://codeium.com/windsurf)
 Codeium's AI IDE with multi-file editing and autonomous coding flows.
 
+### [OpenMagic](https://github.com/Kalmuraee/OpenMagic)
+Browser-side AI coding toolbar for live web app edits with context capture and approved diffs.
+
 ### [Zed](https://zed.dev)
 Lightning-fast collaborative editor with built-in AI assistance.
 
