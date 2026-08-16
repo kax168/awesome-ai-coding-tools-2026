@@ -72,6 +72,9 @@ Auto-generates API docs and keeps them synced.
 
 ## 🧪 Testing & Debugging
 
+### [Agent QA](https://github.com/vostride/agent-qa)
+The self-improving QA agent for software teams, with natural-language web/mobile tests, persistent test memory, and self-healing flows.
+
 ### [Metabob](https://metabob.com)
 AI debugger that finds and fixes complex bugs.
 
