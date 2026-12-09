@@ -90,6 +90,9 @@ Open-source AI agent framework for developers. Build autonomous coding assistant
 ### [Devin](https://www.cognition-labs.com/devin)
 Autonomous AI software engineer (waitlist).
 
+### [ProPR](https://propr.dev/)
+Runs coding agents in parallel in separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests.
+
 ### [Sweep](https://sweep.dev)
 AI that writes code from GitHub issues.
 
